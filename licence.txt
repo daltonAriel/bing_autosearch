@@ -1,0 +1,50 @@
+MIT License with Usage Notice
+====================================
+
+Copyright (c) 2026
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+ADDITIONAL USAGE NOTICE
+------------------------
+This project provides tools that may be used to automate browser actions and
+searches. Automated generation of traffic, interactions, or points on behalf
+of others may violate the terms of service of third-party platforms and/or
+local laws. The author does NOT endorse or authorize use of this software to
+circumvent, manipulate, or abuse any service.
+
+The user is solely responsible for how they use the Software. You must ensure
+your use complies with all applicable laws, regulations and the terms of
+service of any third-party services you interact with.
+
+LIMITATION OF LIABILITY
+-----------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This disclaimer aims to limit the author's liability to the maximum extent
+permitted by law, but it may not exclude liability for illegal acts or
+matters that cannot be limited by contract. This notice does not absolve the
+user from criminal or civil responsibility for unlawful conduct.
+
+LEGAL ADVICE
+------------
+If you require certainty about legal exposure (for example because you will
+deploy this tool in a production or high‑risk environment), consult a
+qualified attorney. This file is not legal advice.
+
+If you prefer a different license (for example Apache 2.0, GPLv3, or a
+custom non-commercial license), tell me and I will update this file.
